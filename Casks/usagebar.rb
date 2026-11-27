@@ -14,14 +14,14 @@ cask "usagebar" do
 
   # UsageBar updates itself through Sparkle.
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "UsageBar.app"
 
   zap trash: [
     "~/.usagebar",
-    "~/Library/Preferences/app.usagebar.UsageBar.plist",
     "~/Library/Caches/app.usagebar.UsageBar",
+    "~/Library/Preferences/app.usagebar.UsageBar.plist",
   ]
 
   caveats <<~EOS
