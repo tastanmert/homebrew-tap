@@ -1,6 +1,6 @@
 cask "usagebar" do
-  version "0.88.12"
-  sha256 "ca0c5bfb4420a89f0ac961aed0c52eb71c66a31a5e70ffee0937829edbb5c96b"
+  version "0.88.13"
+  sha256 "c9762e8d21f325f3f1fc563297a2b8881af842661e071fc3830bdf294e2af1ea"
 
   url "https://github.com/tastanmert/UsageBar/releases/download/v#{version}/UsageBar-#{version}.dmg"
   name "UsageBar"
