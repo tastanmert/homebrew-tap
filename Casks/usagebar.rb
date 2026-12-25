@@ -1,6 +1,6 @@
 cask "usagebar" do
-  version "0.88.14"
-  sha256 "aff8db12ae4275ce0b94126a69f207f01237f6bb7c61ea9f7cd055762dce004b"
+  version "0.88.15"
+  sha256 "9e4f93c7756399011747ab15a94440daac55e42964c26cb667bb5f949c4a7aef"
 
   url "https://github.com/tastanmert/UsageBar/releases/download/v#{version}/UsageBar-#{version}.dmg"
   name "UsageBar"
@@ -23,9 +23,4 @@ cask "usagebar" do
     "~/Library/Caches/app.usagebar.UsageBar",
     "~/Library/Preferences/app.usagebar.UsageBar.plist",
   ]
-
-  caveats <<~EOS
-    UsageBar is not notarized yet. On first launch macOS may block it:
-    open System Settings > Privacy & Security and choose Open Anyway.
-  EOS
 end
